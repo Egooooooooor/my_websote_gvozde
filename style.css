@@ -1,0 +1,124 @@
+@font-face {
+    font-family: "MyFont";
+    src: url("font/Retrogression-Regular.ttf");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+body  {
+    margin: 0;
+    padding: 0;
+    font-size: 135%;
+    font-family: "MyFont";
+    color: #af72af;             
+    background-color: #210b2c;   
+    /*border: 10px solid #e4252b;*/ 
+}
+button {
+    font-family: "MyFont";
+    font-size: 200%;
+    color: #210b2c;            
+    background-color: #ec274e; 
+    padding: 15px;
+    border: 0;
+    cursor: pointer;
+    text-align: center;
+}
+button:active {
+  transform: translateY(2px); /* Сдвиг вниз */
+  background-color: #9d1b35; /* Более темный фиолетовый */
+}
+.content{
+    padding: 20px 100px;
+}
+.atc  {
+    text-align: right;
+    font-family: "MyFont";
+    color: #ec274e;           
+}
+
+.hat  {
+    font-family: "MyFont";
+    color: #210b2c;            
+    background-color: #ec274e; 
+    padding: 10px;
+    /*border: 5px solid #bc96e6;*/
+}
+.hat_title {
+    text-align: center;
+}
+.hat_Cat {
+    text-align: left;
+}
+.ramka {
+    font-family: "MyFont";
+    color: #af72af;
+    background-color: #210b2c;
+    border: 10px solid #bb2241;
+
+    max-width: 450px;      
+    width: 100%;           
+    padding: 24px;         
+    box-sizing: border-box;
+}
+
+.ramka_photo img {
+    border: 10px solid #bb2241;
+    display: block;
+    width: auto;
+    max-width: 100%;
+    height: auto;
+}
+.ramka_photo1 img {
+    border: 10px solid #bb2241;
+    display: block;
+    width: 500;
+    max-width: 100%;
+    height: 500;
+}
+
+.header {
+    display: flex;
+    position: sticky;
+    top: 0;
+    z-index: 100;              /* поверх контента */
+    background: #ec274e;
+    padding: 5px;
+    color: #210b2c;
+    justify-content: space-between; /* разнести по краям */
+    align-items: center;
+    gap: 16px;
+}
+
+.hr_1 {
+    border: 0;                 /* убрать дефолтную рамку браузера */
+    height: 5px;
+    background: #bb2241;
+    margin: 32px 0;
+}
+.hr_2 {
+    border: 0;                 /* убрать дефолтную рамку браузера */
+    height: 5px;
+    background: #af72af;
+    margin: 32px 0;
+}
+footer {
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    display: flex;
+    border: 0;
+    background: #ec274e;
+    color: #210b2c;
+}
+
+a {
+    color: inherit;        /* цвет как у родителя (текста вокруг) */
+    text-decoration: none; /* убрать подчёркивание */
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+}
