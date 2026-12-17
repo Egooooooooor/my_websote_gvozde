@@ -24,6 +24,23 @@ button {
     border: 0;
     cursor: pointer;
     text-align: center;
+    
+}
+button:hover span{
+  background: linear-gradient(
+    90deg,
+    #210b2c, #210b2c, #6338ff, #210b2c
+  );
+   background-size: 200% 100%;
+  -webkit-background-clip: text;   /* префикс нужен для Safari/старых Chrome */
+  background-clip: text;
+  color: transparent;              /* ← обязательно: буквы должны стать прозрачными */
+  animation: flow 2s linear infinite;     /* ← бег слева направо */
+}
+
+@keyframes flow {
+  0%   { background-position: 0% 50%; }   /* видна левая часть градиента */
+  100% { background-position: 200% 50%; } /* радуга «пробежала» 2 полных ширины */
 }
 button:active {
   transform: translateY(2px); /* Сдвиг вниз */
