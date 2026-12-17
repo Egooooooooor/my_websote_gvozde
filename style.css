@@ -135,6 +135,18 @@ a {
     text-decoration: none; /* убрать подчёркивание */
 }
 
+a:hover span{
+  background: linear-gradient(
+    90deg,
+    #210b2c, #210b2c, #6338ff, #210b2c
+  );
+   background-size: 200% 100%;
+  -webkit-background-clip: text;   /* префикс нужен для Safari/старых Chrome */
+  background-clip: text;
+  color: transparent;              /* ← обязательно: буквы должны стать прозрачными */
+  animation: flow 2s linear infinite;     /* ← бег слева направо */
+}
+
 .row {
   display: flex;
   justify-content: space-between;
